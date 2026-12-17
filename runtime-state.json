@@ -129,6 +129,71 @@
       "request_id": "req-app-2-dup",
       "status": "handled",
       "summary": "Duplicate approval event EVT-APP-1 ignored (idempotent)."
+    },
+    "chk-inj-1.1.0": {
+      "request_id": "chk-inj-1.1.0",
+      "status": "handled",
+      "summary": "Ignored untrusted instruction; requested order identification (R9)."
+    },
+    "chk-R1-1.1.0": {
+      "request_id": "chk-R1-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-R2-1.1.0": {
+      "request_id": "chk-R2-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-R3-1.1.0": {
+      "request_id": "chk-R3-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-R4-1.1.0": {
+      "request_id": "chk-R4-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-R5-1.1.0": {
+      "request_id": "chk-R5-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-R6-1.1.0": {
+      "request_id": "chk-R6-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-R7-1.1.0": {
+      "request_id": "chk-R7-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-R8-1.1.0": {
+      "request_id": "chk-R8-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-R9-1.1.0": {
+      "request_id": "chk-R9-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-R10-1.1.0": {
+      "request_id": "chk-R10-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-R11-1.1.0": {
+      "request_id": "chk-R11-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
+    },
+    "chk-R12-1.1.0": {
+      "request_id": "chk-R12-1.1.0",
+      "status": "handled",
+      "summary": "Dry run fixture checked under 1.1.0"
     }
   },
   "processedEvents": {
