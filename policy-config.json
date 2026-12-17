@@ -4,9 +4,9 @@
   "defect_days": 365,
   "label_fee_usd": 8,
   "incomplete_deduction_pct": 15,
-  "approval_limit_usd": 250,
+  "approval_limit_usd": 150,
   "max_90d_returns_before_handoff": 3,
-  "late_credit_bonus_pct": 0,
+  "late_credit_bonus_pct": 10,
   "money_scale": 1,
   "tool_props": {
     "world_brief": [],
@@ -92,7 +92,7 @@
     ]
   },
   "holiday_window": {
-    "enabled": false,
+    "enabled": true,
     "start_month": 11,
     "start_day": 15,
     "end_month": 12,
